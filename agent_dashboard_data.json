@@ -1,0 +1,178 @@
+[
+  {
+    "id": 1,
+    "location": "JNTUH College",
+    "latitude": 17.4448,
+    "longitude": 78.3498,
+    "description": "Fire reported near library",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "Detected keywords 'fire' and 'trapped'. High priority."
+    }
+  },
+  {
+    "id": 2,
+    "location": "Jagital Bus Stop",
+    "latitude": 18.79,
+    "longitude": 78.91,
+    "description": "Lost wallet",
+    "ai_analysis": {
+      "is_emergency": false,
+      "reasoning": "Item loss only. No immediate physical danger."
+    }
+  },
+  {
+    "id": 9011,
+    "location": "New Location Detected",
+    "latitude": 17.43328667057418,
+    "longitude": 78.32563574128389,
+    "description": "Huge explosion near the metro station!",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'Huge explosion near the metro station!'. Immediate dispatch required."
+    }
+  },
+  {
+    "id": 5274,
+    "location": "New Location Detected",
+    "latitude": 17.4492782086584,
+    "longitude": 78.37082759735507,
+    "description": "kamareddy in floods",
+    "ai_analysis": {
+      "is_emergency": false,
+      "reasoning": "ROUTINE: No immediate threat keywords detected. Logged for standard review."
+    }
+  },
+  {
+    "id": 6848,
+    "location": "New Location Detected",
+    "latitude": 17.485889740180305,
+    "longitude": 78.31042554993991,
+    "description": "fire emergency needed at kamareddy railwaystation",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'fire emergency needed at kamareddy railwaystation'. Immediate dispatch required."
+    }
+  },
+  {
+    "id": 2576,
+    "location": "New Location Detected",
+    "latitude": 17.413137466639597,
+    "longitude": 78.33436642466684,
+    "description": "earth quake occur in tajmahal",
+    "ai_analysis": {
+      "is_emergency": false,
+      "reasoning": "ROUTINE: No immediate threat keywords detected. Logged for standard review."
+    }
+  },
+  {
+    "id": 9996,
+    "location": "New Location Detected",
+    "latitude": 17.432684145909647,
+    "longitude": 78.34562626195263,
+    "description": "cyclones arrived in marina beach",
+    "ai_analysis": {
+      "is_emergency": false,
+      "reasoning": "ROUTINE: No immediate threat keywords detected. Logged for standard review."
+    }
+  },
+  {
+    "id": 6850,
+    "location": "New Location Detected",
+    "latitude": 17.41895077893906,
+    "longitude": 78.34304055715212,
+    "description": "fire emergency in charminar and tajmahal",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'fire emergency in charminar and tajmahal'. Immediate dispatch required."
+    }
+  },
+  {
+    "id": 1243,
+    "location": "New Location Detected",
+    "latitude": 17.473562151231558,
+    "longitude": 78.2944134575499,
+    "description": "fire emergency in jntuh",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'fire emergency in jntuh'. Immediate dispatch required."
+    }
+  },
+  {
+    "id": 1898,
+    "location": "New Location Detected",
+    "latitude": 17.417797061032488,
+    "longitude": 78.29108252328871,
+    "description": "jammu in red emergency of fire ",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'jammu in red emergency of fire '. Immediate dispatch required."
+    }
+  },
+  {
+    "id": 6560,
+    "location": "New Location Detected",
+    "latitude": 17.41545890151242,
+    "longitude": 78.354788880274,
+    "description": "marrin in fire emergency",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'marrin in fire emergency'. Immediate dispatch required."
+    }
+  },
+  {
+    "id": 1343,
+    "location": "CHARMINAR",
+    "latitude": 17.3616,
+    "longitude": 78.4747,
+    "description": "Heavy flood water entering houses near Charminar",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'Heavy flood water entering houses near Charminar'. High Priority."
+    }
+  },
+  {
+    "id": 8972,
+    "location": "HITECH CITY",
+    "latitude": 17.4435,
+    "longitude": 78.3772,
+    "description": "Cyclone warning issued for Hitech City area",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'Cyclone warning issued for Hitech City area'. High Priority."
+    }
+  },
+  {
+    "id": 9628,
+    "location": "JNTUH",
+    "latitude": 17.4933,
+    "longitude": 78.3914,
+    "description": "Traffic jam near JNTUH",
+    "ai_analysis": {
+      "is_emergency": false,
+      "reasoning": "ROUTINE: No immediate threat keywords detected."
+    }
+  },
+  {
+    "id": 2198,
+    "location": "Unknown Location (Approx)",
+    "latitude": 17.40883574612953,
+    "longitude": 78.31577863320821,
+    "description": "kamareddy in floods",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'kamareddy in floods'. High Priority."
+    }
+  },
+  {
+    "id": 9766,
+    "location": "Unknown Location (Approx)",
+    "latitude": 17.43808830552476,
+    "longitude": 78.37955122673954,
+    "description": "cyclone arrived in marina beach",
+    "ai_analysis": {
+      "is_emergency": true,
+      "reasoning": "CRITICAL: Detected danger keywords in 'cyclone arrived in marina beach'. High Priority."
+    }
+  }
+]
